@@ -16,17 +16,17 @@ No one person knows everything.  We are a community of very smart, motivated, an
 
 
 
-*WiFi
+* WiFi
 
-*Bluetooth
+* Bluetooth
 
-*HAM Radio
+* HAM Radio
 
-*SDR
+* SDR
 
-*RFID
+* RFID
 
-*NFC
+* NFC
 
 
 

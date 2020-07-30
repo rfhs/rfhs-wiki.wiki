@@ -14,6 +14,6 @@ No one person knows everything.  We are a community of very smart, motivated, an
 
 ## Rules for Contributing
 
-Stay on topic
-Site all sources
-provide links and give credit
+* Stay on topic
+* Site all sources
+* Provide links and Give proper credit

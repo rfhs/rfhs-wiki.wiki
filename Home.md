@@ -8,10 +8,15 @@ No one person knows everything.  We are a community of very smart, motivated, an
 ### Areas of interest
 
 -General Use
+
 -Research
+
 -Security Research
+
 -Security Vulnerabilities
+
 -Hacking
+
 -Cracking
 
 

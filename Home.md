@@ -39,7 +39,9 @@ No one person knows everything.  We are a community of very smart, motivated, an
 
 ### Links for RFHS
 [Main Site](http://wctf.ninja)
-
+[Twitter WCTF] (https://twitter.com/wctf_us)
+[Twitter Wireless Village] (https://twitter.com/WiFi_Village)
+[Twitter RFHS] (https://twitter.com/rfhackers)
 
 
 

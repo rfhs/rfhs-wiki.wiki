@@ -13,6 +13,8 @@
 
 ## github repos
 
+
+
 ##
 
 
@@ -26,7 +28,7 @@
 
 # Security Research
 
-
+Raptorcapture
 
 
 
@@ -49,3 +51,11 @@
 
 
 # Tools
+
+SDR Basics Breakout
+SDR Ninja Software Defined Radio
+RTL-SDR.com
+Signal Identification Guide
+
+HackRF
+YardstickOne

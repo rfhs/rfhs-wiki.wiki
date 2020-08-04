@@ -55,4 +55,4 @@ No one person knows everything.  We are a community of very smart, motivated, an
 * Stay on topic
 * Site all sources
 * Provide links and Give proper credit
-* Provide informaiton in [Markdown] (https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* Provide informaiton in [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)

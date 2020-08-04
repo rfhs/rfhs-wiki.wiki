@@ -24,7 +24,9 @@
 
 ## github repos
 
-## 
+
+
+##
 
 
 
@@ -43,9 +45,9 @@
 
 # Security Vulnerabilities
 
-KRACK
+[KRACK](https://www.krackattacks.com/)
 
-DRAGONFLY
+[DRAGONBLOOD](https://wpa3.mathyvanhoef.com/)
 
 
 
@@ -63,7 +65,14 @@ DRAGONFLY
 
 # Tools
 
-Aircrack-ng
+[Aircrack-ng](https://www.aircrack-ng.org/)
 
+[Kismet](https://www.kismetwireless.net/)
 
+Wifite
 
+Reaver
+
+Fern Wifi Cracker
+
+Wireshark

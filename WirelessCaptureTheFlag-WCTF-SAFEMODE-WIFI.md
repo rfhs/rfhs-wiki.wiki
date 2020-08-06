@@ -2,7 +2,7 @@
 
 ## Virtual WiFi
 
-
+Not done yet more info to come.  Keep an eye on discord and twitter for updates.
 
 
 ## Wiggle War Drive

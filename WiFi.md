@@ -49,7 +49,7 @@
 
 [DRAGONBLOOD](https://wpa3.mathyvanhoef.com/)
 
-
+[HTTP2/WPA3](https://portswigger.net/daily-swig/researchers-exploit-http-2-wpa3-protocols-to-stage-highly-efficient-timeless-timing-attacks)
 
 
 

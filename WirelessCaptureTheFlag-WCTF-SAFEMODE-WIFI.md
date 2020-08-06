@@ -1,5 +1,9 @@
 # DEFCON28-SAFEMODE-WIFI
 
+## Virtual WiFi
+
+
+
 
 ## Wiggle War Drive
 
@@ -23,3 +27,14 @@ Secondly, you need to define the area in which you'll be wardriving/stumbling/ne
 The goal of the contest is detect, log, and submit WiFi points within the area you've designated! Submission will take place by uploading to WiGLE.net in the usual manner. If you're running the WiGLE android client, you can submit directly from the app. A complete list of supported upload formats is provided in the FAQ: https://wigle.net/faq and in the dialog presented when you click "upload file" on the upload page: https://wigle.net/uploads. NOTE: recent versions of Kismet have an convenient export-for-wigle function: https://www.kismetwireless.net/docs/readme/wigle/. You can detect points any way you want, but if we find you faking points or getting them from non-sensor sources, the whole upload will be be disqualified, and your account may be disqualified. We'll be taking precautions to detect some obvious means of cheating, but what fun would it be if we told you what they were?
 
 We caution you as stumblers: you should obey all local ordinances (including speed limits, right of way, traffic signals, private property restrictions and other legal limits) as may pertain to your activities. Just as with all wardriving, you're responsible for staying safe and acting as a responsible autonomous human regardless of the contest goals. Please be smart about where you detect networks and think carefully about any sensitive information you detect or upload. Particularly: if you find yourself in a sensitive situation or with access to information that could put yourself or other humans at risk, don't submit it. This contest is a fun way to learn and demonstrate your skills - it isn't worth risking anyone's well-being.
+
+
+## More Wigle information
+
+The total available for the war drive is 3000 points.  These points will be distributed as a percentage of the total to the players that submit to the challenge.  This is like the scoring for King of the Hill.  Remember the AP only counts the first time it is submitted, so submit early and often.  The second time it is submitted will not count to that player.
+
+Within the areas that each of the players has chosen there are "foxes", and these foxes are plus ups to your score, and will enhance your total.  For the duration of the contest, it's being presented in the wigle search interfaces with a fake BSSID - unless the "owner" of that fox reports the real BSSID from stumbling, ostensibly proving that they detected it rather that got it from the API at which point they get a "fox found".  The amount of foxes in an area are based on the QOS of that area and are points in the WiGLE dataset observed recently and often enough that we believe you will be able to find it if you cover the area you've subscribed to.
+
+Points are given for new APs found that have been verified in a quadrant over the amount in that area before you started driving that area.  This as a percentage also factors in to your total points.
+
+Like we said this may not be enough to force a win, but will very likely be a factor in the final scoring.

@@ -23,6 +23,42 @@ For lrs, submit the full packet, including the sync word
 
 For pocsag, submit message as 1 flag, capcode as a 2nd flag
 
+## WOODY BOXES
+
+#### BOX1
+
+What type of modulation the signal uses?
+
+Tell me what the ID in HEX is?
+
+Tell me the state?
+
+What is the normal operating freq in Mhz just the Number of the device (non virtualized)?
+
+
+#### BOX2
+
+Flags:
+
+What is the modulations no spaces no hyphens?
+
+Tell me what type of device does this control?
+
+What is the complete hexcode?
+
+
+#### BOX3
+
+Flags:
+
+What is the modulation?
+
+Is the device currently in RTL_433?
+
+What letter would you use to add the device to your search.
+
+
+
 
 
 

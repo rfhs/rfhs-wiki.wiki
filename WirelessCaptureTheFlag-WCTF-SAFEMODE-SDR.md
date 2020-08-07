@@ -35,6 +35,10 @@ Tell me the state?
 
 What is the normal operating freq in Mhz just the Number of the device (non virtualized)?
 
+“SDR_BOX_1_FINAL”
+Use the signal from SDR_BOX_1 challenge and DM Woody in discord the command line string that will have your team name as the model name and demodulate to the screen on RTL_433.  In the unlikely event you are correct Woody will send you a flag to input.  This is a manual verification patience is required.
+
+
 
 #### BOX2
 

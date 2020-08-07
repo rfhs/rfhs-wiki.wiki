@@ -27,7 +27,7 @@ For pocsag, submit message as 1 flag, capcode as a 2nd flag
 
 #### BOX1
 
-What type of modulation the signal uses?
+Box1 easy removed
 
 Tell me what the ID in HEX is?
 

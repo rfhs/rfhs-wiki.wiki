@@ -12,12 +12,13 @@ We have virtualized our environment and have had to make a few modificaiton but 
 * You will run some scripts from our github [SDR TOOLS](https://github.com/rfhs/wctf-sdr-tools/)
 * To be fair things may be a little easier in some ways and sigidwiki will be very helpul
 * We are using ZMQ this year to give you as close to real world as possible
+https://github.com/rfhs/rfhs-wiki/wiki/WirelessCaptureTheFlag-WCTF-SAFEMODE-SDR
 
 sdr.rfhackers.com
 
 ### WIFI challenges
 
-*TBD*
+https://github.com/rfhs/rfhs-wiki/wiki/WirelessCaptureTheFlag-WCTF-SAFEMODE-WIFI
 
 ### FOX Hunts
 * We found creative ways to put out a "fox" see our SDR SAFEMODE wiki

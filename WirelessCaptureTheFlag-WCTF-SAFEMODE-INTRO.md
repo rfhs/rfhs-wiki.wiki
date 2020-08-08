@@ -1,12 +1,12 @@
 ## What is the Wireless Capture the WiFi_Village
 
-We are now RFHACKERS SANCTUARY
+We are now RF HACKERS SANCTUARY
 
 rfhackers.com
 
 Welcome to the new normal of virtual greatness
 
-We have virtualized our environment and have had to make a few modificaiton but you can expect to see the following
+We have virtualized our environment and have had to make a few modificaiton but you can expect to see the following:
 
 ### SDR Challenges
 * You will run some scripts from our github [SDR TOOLS](https://github.com/rfhs/wctf-sdr-tools/)

@@ -23,13 +23,13 @@ You supply your own internet. We can see you, so be careful
 
 ## Software Defined Radio (SDR) Challenges
 
-You will run some scripts from https://github.com/rfhs/wctf-sdr-tools or create your own ZMQ receivers
+You will run some scripts from [Here](https://github.com/rfhs/wctf-sdr-tools) or create your own ZMQ receivers
 
-https://github.com/rfhs/rfhs-wiki/wiki/WirelessCaptureTheFlag-WCTF-SoftwareDefinedRadio-Challenges
+[SDR Challenges](https://github.com/rfhs/rfhs-wiki/wiki/WirelessCaptureTheFlag-WCTF-SoftwareDefinedRadio-Challenges)
 
 ## WIFI Challenges
 
-https://github.com/rfhs/rfhs-wiki/wiki/WirelessCaptureTheFlag-WCTF-WIFI-Challenges
+[Wifi Challenges](https://github.com/rfhs/rfhs-wiki/wiki/WirelessCaptureTheFlag-WCTF-WIFI-Challenges)
 
 ## FOX Hunts
 

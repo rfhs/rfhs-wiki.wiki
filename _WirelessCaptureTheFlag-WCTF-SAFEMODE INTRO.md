@@ -1,23 +1,23 @@
 ## What is the Wireless Capture the WiFi_Village
 
-We are now RFHACKERS SANCTUARY
+We are now RF HACKERS SANCTUARY
 
 rfhackers.com
 
 Welcome to the new normal of virtual greatness
 
-We have virtualized our environment and have had to make a few modificaiton but you can expect to see the following
+We have virtualized our environment and have had to make a few modifications but you can expect to see the following:
 
 ### SDR Challenges
 * You will run some scripts from our github [SDR TOOLS](https://github.com/rfhs/wctf-sdr-tools/)
-* To be fair things may be a little easier in some ways and sigidwiki will be very helpul
+* To be fair things may be a little easier in some ways and sigidwiki will be very helpful
 * We are using ZMQ this year to give you as close to real world as possible
 
-sdr.rfhackers.com
+https://github.com/rfhs/rfhs-wiki/wiki/WirelessCaptureTheFlag-WCTF-SAFEMODE-SDR
 
 ### WIFI challenges
 
-*TBD*
+https://github.com/rfhs/rfhs-wiki/wiki/WirelessCaptureTheFlag-WCTF-SAFEMODE-WIFI
 
 ### FOX Hunts
 * We found creative ways to put out a "fox" see our SDR SAFEMODE wiki

@@ -37,7 +37,7 @@ We found creative ways to put out a "fox" see (per conference)
 
 ## Wordlist
 
-https://github.com/rfhs/wctf-files/blob/master/wordlist/cyberpunk.words
+[CyberPunk](https://github.com/rfhs/wctf-files/blob/master/wordlist/cyberpunk.words)
 
 
 *The wordlist is also present in the /root directory of the contestant virtual environments*

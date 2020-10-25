@@ -1,7 +1,7 @@
 # WCTF Software Defined Radio Challenges
 
 
-## HAM_DIGITAL_1
+## HAM_DIGITAL_n
 
 Port Range 655X-655X is running a digital mode commonly used in ham radio.
 
@@ -15,13 +15,13 @@ Hint
 Commonly available ham radio software can be used to decode this.  Examples include: fldigi, qsstv, direwolf, minimodem, wsjtx
 </details>
 
-## HAM_DIGITAL_2
+## HAM_SSTV_n
 
 Port Range 655X-655X is running a digital mode commonly used in ham radio.
 
 Flag
 
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard.
+Properly decoding this signal will give you an image that contains a readable ascii string which may be submitted to the scoreboard.
 
 Hint
 <details>
@@ -29,135 +29,12 @@ Hint
 Commonly available ham radio software can be used to decode this.  Examples include: fldigi, qsstv, direwolf, minimodem, wsjtx
 </details>
 
-## HAM_DIGITAL_3
-
-Port Range 655X-655X is running a digital mode commonly used in ham radio.
-
-Flag
-
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard.
-
-Hint
-<details>
-  <summary>Click here to see hint</summary>
-Commonly available ham radio software can be used to decode this.  Examples include: fldigi, qsstv, direwolf, minimodem, wsjtx
-</details>
-
-## HAM_DIGITAL_4
-
-Port Range 655X-655X is running a digital mode commonly used in ham radio.
-
-Flag
-
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard.
-
-Hint
-<details>
-  <summary>Click here to see hint</summary>
-Commonly available ham radio software can be used to decode this.  Examples include: fldigi, qsstv, direwolf, minimodem, wsjtx
-</details>
-
-## HAM_DIGITAL_5
-
-Port Range 655X-655X is running a digital mode commonly used in ham radio.
-
-Flag
-
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard.
-
-Hint
-<details>
-  <summary>Click here to see hint</summary>
-Commonly available ham radio software can be used to decode this.  Examples include: fldigi, qsstv, direwolf, minimodem, wsjtx
-</details>
-
-## HAM_DIGITAL_6
-
-Port Range 655X-655X is running a digital mode commonly used in ham radio.
-
-Flag
-
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard.
-
-Hint
-<details>
-  <summary>Click here to see hint</summary>
-Commonly available ham radio software can be used to decode this.  Examples include: fldigi, qsstv, direwolf, minimodem, wsjtx
-</details>
-
-## HAM_MORSE_1
+## HAM_MORSE_n
 
 Port Range 656X-656X is running morse code as commonly used in ham radio.
 
 Flag
 
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard. Must be submitted in ALL CAPS.
-
-Hint
-<details>
-  <summary>Click here to see hint</summary>
-.. ..-. ....... -.-- --- ..- ....... -.-. .- -. ....... .-. . .- -.. ....... - .... .. ... ....... -.-- --- ..- ....... -.. --- -. - ....... -. . . -.. ....... .- ....... .... .. -. -
-</details>
-
-## HAM_MORSE_2
-
-Port Range 656X-656X is running morse code as commonly used in ham radio.
-
-Flag
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard. Must be submitted in ALL CAPS.
-
-Hint
-<details>
-  <summary>Click here to see hint</summary>
-.. ..-. ....... -.-- --- ..- ....... -.-. .- -. ....... .-. . .- -.. ....... - .... .. ... ....... -.-- --- ..- ....... -.. --- -. - ....... -. . . -.. ....... .- ....... .... .. -. -
-</details>
-
-## HAM_MORSE_3
-
-Port Range 656X-656X is running morse code as commonly used in ham radio.
-
-Flag
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard. Must be submitted in ALL CAPS.
-
-Hint
-<details>
-  <summary>Click here to see hint</summary>
-.. ..-. ....... -.-- --- ..- ....... -.-. .- -. ....... .-. . .- -.. ....... - .... .. ... ....... -.-- --- ..- ....... -.. --- -. - ....... -. . . -.. ....... .- ....... .... .. -. -
-</details>
-
-## HAM_MORSE_4
-
-Port Range 656X-656X is running morse code as commonly used in ham radio.
-
-Flag
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard. Must be submitted in ALL CAPS.
-
-Hint
-<details>
-  <summary>Click here to see hint</summary>
-.. ..-. ....... -.-- --- ..- ....... -.-. .- -. ....... .-. . .- -.. ....... - .... .. ... ....... -.-- --- ..- ....... -.. --- -. - ....... -. . . -.. ....... .- ....... .... .. -. -
-</details>
-
-
-## HAM_MORSE_5
-
-Port Range 656X-656X is running morse code as commonly used in ham radio.
-
-Flag
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard. Must be submitted in ALL CAPS.
-
-
-Hint
-<details>
-  <summary>Click here to see hint</summary>
-.. ..-. ....... -.-- --- ..- ....... -.-. .- -. ....... .-. . .- -.. ....... - .... .. ... ....... -.-- --- ..- ....... -.. --- -. - ....... -. . . -.. ....... .- ....... .... .. -. -
-</details>
-
-## HAM_MORSE_6
-
-Port Range 656X-656X is running morse code as commonly used in ham radio.
-
-Flag
 Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard. Must be submitted in ALL CAPS.
 
 Hint
@@ -181,46 +58,6 @@ Hint
 You are doing this manually, software examples include audacity, urh, inspectrum, and baudline.
 </details>
 
-## SDR_ASK_2
-
-Port Range 657X-657X is running Amplitude Shift Keying.  Capture this signal and use ASK methods to decode it.
-
-Flag
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard.
-
-<details>
-  <summary>Click here to see hint</summary>
-Hint
-You are doing this manually, software examples include audacity, urh, inspectrum, and baudline.
-</details>
-
-## SDR_ASK_3
-
-Port Range 657X-657X is running Amplitude Shift Keying.  Capture this signal and use ASK methods to decode it.
-
-Flag
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard.
-
-Hint
-<details>
-  <summary>Click here to see hint</summary>
-Hint
-You are doing this manually, software examples include audacity, urh, inspectrum, and baudline.
-</details>
-
-## SDR_ASK_4
-
-Port Range 657X-657X is running Amplitude Shift Keying.  Capture this signal and use ASK methods to decode it.
-
-Flag
-Properly decoding this signal will give you a readable ascii string which may be submitted to the scoreboard.
-
-Hint
-<details>
-  <summary>Click here to see hint</summary>
-Hint
-You are doing this manually, software examples include audacity, urh, inspectrum, and baudline.
-</details>
 
 ## Black Box
 

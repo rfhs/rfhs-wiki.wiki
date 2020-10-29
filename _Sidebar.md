@@ -1,6 +1,6 @@
 # [Home](Home)
 
-# Wireless CTF Information
+## Wireless CTF Information
  [Getting Started](WirelessCaptureTheFlag-WCTF-Virtual-HowToGetStarted)
 
  [WCTF Rules](WirelessCaptureTheFlag-WCTF-RULES)
@@ -12,7 +12,7 @@
  [WCTF Foxhunt](WirelessCaptureTheFlag-WCTF-FoxHunt)
 
 
-# Resources
+## Resources
  [WiFi](WiFi)
 
  [BlueTooth](BlueTooth)
@@ -25,5 +25,5 @@
 
  [Software Defined Radio](Software-Defined-Radio)
 
-# Other
+## Other
  [Contributors](zz-contributors)

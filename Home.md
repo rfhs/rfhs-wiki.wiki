@@ -6,36 +6,19 @@ No one person knows everything.  We are a community of very smart, motivated, an
 
 
 ### Areas of interest
-
 - General Use
-
 - Research
-
 - Security Research
-
 - Security Vulnerabilities
-
 - Hacking
-
 - Cracking
 
-
-
 * WiFi
-
 * Bluetooth
-
 * Ham Radio
-
 * SDR
-
 * RFID
-
 * NFC
-
-
-
-
 
 ### Links for RFHS
 [Main Site](http://wctf.ninja)
@@ -45,8 +28,6 @@ No one person knows everything.  We are a community of very smart, motivated, an
 [Twitter Wireless Village](https://twitter.com/WiFi_Village)
 
 [Twitter RFHS](https://twitter.com/rfhackers)
-
-
 
 
 

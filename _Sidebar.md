@@ -7,9 +7,10 @@
 
  [WiFi Challenges](WirelessCaptureTheFlag-WCTF-WIFI-Challenges)
 
+ [Software Defined Radio Challenges](WirelessCaptureTheFlag-WCTF-SoftwareDefinedRadio-Challenges)
+
  [WCTF Foxhunt](WirelessCaptureTheFlag-WCTF-FoxHunt)
 
- [Software Defined Radio Challenges](WirelessCaptureTheFlag-WCTF-SoftwareDefinedRadio-Challenges)
 
 # Resources
  [WiFi](WiFi)
@@ -24,4 +25,5 @@
 
  [Software Defined Radio](Software-Defined-Radio)
 
-### [Contributors](zz-contributors)
+# Other
+ [Contributors](zz-contributors)

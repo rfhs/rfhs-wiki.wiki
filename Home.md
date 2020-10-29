@@ -7,17 +7,17 @@ No one person knows everything.  We are a community of very smart, motivated, an
 
 ### Areas of interest
 
--General Use
+- General Use
 
--Research
+- Research
 
--Security Research
+- Security Research
 
--Security Vulnerabilities
+- Security Vulnerabilities
 
--Hacking
+- Hacking
 
--Cracking
+- Cracking
 
 
 
@@ -25,7 +25,7 @@ No one person knows everything.  We are a community of very smart, motivated, an
 
 * Bluetooth
 
-* HAM Radio
+* Ham Radio
 
 * SDR
 

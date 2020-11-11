@@ -80,13 +80,22 @@ This is a 2GIG device, alarms should be going off.
 ## Box_2
 
 Port Range 658X-658X is running some kind of consumer wireless system.
+There are three signals that have been captured.
+Two signals are a medium command one is a low command.
+All three of the signals came from the same remote. The difference is that Signal 1 came from the remote with dip switch 2 flipped to on. Signal 2 had the dip switch in position 3 and signal 3 came from the dip switch position 4 on.
+this is a picture of the remote:
+![UC7070T](https://raw.githubusercontent.com/rfhs/rfhs-wiki/master/files/images/UC7070T.jpg)
 
-Flag
+Flag 1: Tells us the fcc ID number for this remote with no spaces all lower case
+
+Flag 2: send the hex code bits 1-9 of the medium power command no spaces all lower case
+
+Flag 3: send us the hex code bits 1-9 for a low power signal from the remote as you see it in the picture.
 
 <details>
   <summary>Click here to see hint</summary>
 Hint
-This thing only lives between in 304MHz and 304MHz
+Everything you need is in the picture.  No, seriously.
 </details>
 
 ## Box_3

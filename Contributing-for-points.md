@@ -1,4 +1,4 @@
-# Contributing to earn points
+# Contributing to the wiki to earn points
 
 ## Rules:
 - Create meaningful content to guide others through the RF CTF.

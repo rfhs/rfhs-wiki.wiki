@@ -1,4 +1,4 @@
-# What is the Wireless Capture the Flag?
+# What is the RF Capture the Flag?
 *new intro blurb goes here*
 
 
@@ -29,7 +29,7 @@ You will run some scripts from [Here](https://github.com/rfhs/wctf-sdr-tools) or
 
 ## WIFI Challenges
 
-[Wifi Challenges](https://github.com/rfhs/rfhs-wiki/wiki/WirelessCaptureTheFlag-WCTF-WIFI-Challenges)
+[Wifi Challenges](https://github.com/rfhs/rfhs-wiki/wiki/RF-CTF-WIFI-Challenges)
 
 ## FOX Hunts
 

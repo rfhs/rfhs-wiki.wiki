@@ -4,6 +4,7 @@ The world is in play again this year, ABC - Always Be Collecting (in your quadra
 
 ## Sign Up
 Go to: https://wigle.net/wwwdintro
+
 Follow the directions to create an account (if needed), sign up, and pick a quadrant.
  
 ## Game Play

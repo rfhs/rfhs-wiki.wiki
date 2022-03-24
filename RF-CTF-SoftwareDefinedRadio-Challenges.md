@@ -243,7 +243,9 @@ First person to solve all three Gets the SWAG Antenna.
 Gotenna:
 This challenge will be based on the original gotennas.
 There will be several messages playing. You have three challenges
+
 #1 Tell me what freqs group these devices use.
+
 #2 Gotennas Says: This challnges is an open broadcast. You need to send us in human readable exactly what the payload was. For example if the payload is in hex make it human readable this means real words. 
 
 #3 Go Numbers

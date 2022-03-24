@@ -18,7 +18,7 @@ The AP fox is a WiFi AP and will be deployed. The MAC address will be announced 
 * 	1000 and 1500 on sat
 
 ### Bluetooth
-The bluetooth fox is a device that will be deployed. The MAC address will be announced over @rf_ctf, the tweet will say that the bluetooth fox is deployed and give the MAC address.  The bluetooth fox will only be captured if asked directly "are you the bluetooth fox" if the fox hears mnay people in an area being asked they will flee and turn off the device for 10 minutes.  The deployment schedule will be:
+The bluetooth fox is a device that will be deployed. The MAC address will be announced over @rf_ctf, the tweet will say that the bluetooth fox is deployed and give the MAC address.  The bluetooth fox will only be captured if asked directly "are you the bluetooth fox" if the fox hears many people in an area being asked they will flee and turn off the device for 10 minutes.  The deployment schedule will be:
 * 	1500 on thursday
 * 	1000 and 1500 on fri
 * 	1000 and 1500 on sattrack by BSSID

@@ -70,7 +70,7 @@ Hint
 </details>
 
 
-## SDR_ASK_X
+## SDR_ASK_n
 
 ### Virtual
 
@@ -90,7 +90,7 @@ Properly decoding this signal will give you a readable ascii string which may be
 You are doing this manually, software examples include audacity, urh, inspectrum, and baudline.
 </details>
 
-## BROADCAST_X
+## BROADCAST_n
 
 ### Virtual
 

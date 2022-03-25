@@ -70,13 +70,15 @@ Hint
 </details>
 
 
-## SDR_ASK_1
+## SDR_ASK_X
 
 ### Virtual
 
 Port Range 6561-6564 is running Amplitude Shift Keying.  Capture this signal and use ASK methods to decode it.
 
 ### Physical
+
+Look for the signal in the US Amateur Radio bands.
 
 ### Flag
 

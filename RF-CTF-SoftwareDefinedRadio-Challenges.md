@@ -33,7 +33,7 @@ Commonly available ham radio software can be used to decode this.  Examples incl
 
 ### Virtual
 
-Port Range 6560 is running a Slow Scan Television mode commonly used in ham radio.
+Port Range 6565 is running a Slow Scan Television mode commonly used in ham radio.
 
 ### Physical
 
